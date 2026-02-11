@@ -1,5 +1,5 @@
 [project]
-name = "owl-mcp"
+name = "iflow-mcp_ai4curation-owl-mcp"
 description = "A MCP server for OWL ontology operations"
 readme = "README.md"
 authors = [
